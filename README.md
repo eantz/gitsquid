@@ -1,5 +1,9 @@
 # GitSquid — a desktop Git client
 
+
+[![Watch the demo](https://i3.ytimg.com/vi/uBpxVNC-zfM/maxresdefault.jpg)](https://youtu.be/uBpxVNC-zfM)
+
+
 A GitKraken-inspired Git client for macOS (Apple Silicon and Intel; Linux and
 Windows build too) written in Rust with eframe/egui. It drives your installed
 `git` binary for everything, shows a correct multi-lane commit graph, keeps one
